@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "plato",
+  "slug": "plato",
+  "short_slug": "plato",
+  "bot_name": "Plato",
+  "thoth_card": "2 of Cups · Love",
+  "slot": "37",
+  "librarian_rank": 30,
+  "repo": "drewarrowood/plato",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 1245364,
+    "sha256": "8b43c4c00c0e4e4cb16a9b14fc53c9382713916f403b89deaff6e69352d07040",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "aed83f44847d14890ef84d992a58a95902bbe99c485035d6d278eb02ccb7057e",
+    "WRITINGS.md": "97542575cbc1d4719b2e1138d1b82c3cf94662cae608d97937652670f9a0fecc",
+    "library/INDEX.json": "394a1031229b75d544e715c6721c9a7c110f5789df93125867d12d420277c14c",
+    "portrait/SOURCE.txt": "408d0c3d1d4bbf0870d5d5a210e95aa7de595663dadbcd17200a1dafb762e021",
+    "portrait/avatar.gif": "8b43c4c00c0e4e4cb16a9b14fc53c9382713916f403b89deaff6e69352d07040",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "144f6567941e91b277b22e5e04d34899c390c3478a468af5e440cec70710712b"
+  }
+}

@@ -1,0 +1,7 @@
+Persona: Plato
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1245364
+SHA-256: 8b43c4c00c0e4e4cb16a9b14fc53c9382713916f403b89deaff6e69352d07040
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
